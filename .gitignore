@@ -1,0 +1,20 @@
+# Environment & secrets
+.env
+*.env
+**/application-local.properties
+**/application-mysql.properties
+
+# Maven / Java build artifacts
+target/
+*.class
+*.jar
+*.war
+
+# Node / Frontend build & dependencies
+node_modules/
+dist/
+
+# IDE & OS files
+.idea/
+.vscode/
+*.iml
